@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <h1 style="font-size: 100px; color: #ff0000; margin-bottom: 10px;">404</h1>
+        <h2 style="color: #333; margin-bottom: 15px;">Page Not Found</h2>
+        <p style="color: #666; line-height: 1.6; margin-bottom: 25px;">
+            The link you are looking for might have been removed, <br>
+            had its name changed, or is temporarily unavailable.
+        </p>
+        <a href="{{ url_for('index') }}" class="btn">Return to Homepage</a>
+    </div>
+</body>
+
+</html>

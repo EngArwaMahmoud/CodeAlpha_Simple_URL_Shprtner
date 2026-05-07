@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arwa's URL Shortener</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <h2>URL Shortener </h2>
+
+        <form method="POST" class="form-group">
+            <input type="url" name="long_url" placeholder="Paste your long link here..." required>
+            <button type="submit">Shorten it</button>
+        </form>
+
+        {% if short_url %}
+        <div class="result-box">
+            <p>Your short link is ready:</p>
+            <a href="{{ short_url }}" class="short-url" target="_blank">{{ short_url }}</a>
+        </div>
+        {% endif %}
+    </div>
+</body>
+
+</html>
