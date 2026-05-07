@@ -15,7 +15,7 @@ A professional, lightweight URL shortening service built with **Python** and **F
 * **Frontend:** HTML5, CSS3 (Modern Flexbox/Grid).
 * **Templating:** Jinja2.
 
-## 📂 Project Structure
+## 📂 Project Structure & Author
 ```text
 ├── static/          # CSS files and styling
 ├── templates/       # HTML templates (index, 404)
@@ -24,6 +24,7 @@ A professional, lightweight URL shortening service built with **Python** and **F
 ├── utils.py         # Short code generation logic
 └── urls.db          # SQLite database file
 
-## 👩‍💻 Author
-**Arwa Mahmoud** - *Computer Engineering Student* <br>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eng-arwa-mahmoud/)
+-------------------------------------------------------
+Author: Arwa Mahmoud - Computer Engineering Student
+LinkedIn: [https://www.linkedin.com/in/eng-arwa-mahmoud/]
+-------------------------------------------------------
